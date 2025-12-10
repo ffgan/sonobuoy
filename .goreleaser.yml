@@ -12,6 +12,7 @@ builds:
       - 386
       - ppc64le
       - s390x
+      - riscv64
     ignore:
       - goos: darwin
         goarch: 386
@@ -19,6 +20,10 @@ builds:
         goarch: ppc64le
       - goos: darwin
         goarch: s390x
+      - goos: windows
+        goarch: riscv64
+      - goos: darwin
+        goarch: riscv64
       - goos: windows
         goarch: arm64
       - goos: windows
