@@ -9,7 +9,7 @@ TARGET=sonobuoy
 GOTARGET=github.com/vmware-tanzu/"$TARGET"
 GOPATH=$(go env GOPATH)
 REGISTRY=sonobuoy
-LINUX_ARCH=(amd64 arm64 ppc64le s390x riscv64)
+LINUX_ARCH=(riscv64)
 
 # Currently only under a single arch, can iterate over these and still assume arch value.
 WIN_ARCH=amd64

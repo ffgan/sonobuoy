@@ -165,13 +165,13 @@ jobs:
           # docker load -i build/linux/s390x/sonobuoy-img-linux-s390x-${{ github.run_id }}.tar
           docker load -i build/linux/riscv64/sonobuoy-img-linux-riscv64-${{ github.run_id }}.tar
           docker image ls
-          docker tag sonobuoy/sonobuoy:riscv64-rv64 ghci.io/ffgan/sonobuoy:riscv64-rv64
+          docker tag sonobuoy/sonobuoy:riscv64${{github.ref_name}} ghci.io/ffgan/sonobuoy:riscv64
 
       - name: Build and push
         uses: docker/build-push-action@v6
         with:
           push: true
-          tags: ghci.io/ffgan/sonobuoy:riscv64-rv64
+          tags: ghci.io/ffgan/sonobuoy:riscv64
       # - name: Login to Docker Hub
       #   uses: docker/login-action@v2
       #   with:
